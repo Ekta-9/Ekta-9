@@ -8,11 +8,11 @@ Turning real-world problems into working code.
 &nbsp;
 <a href="https://github.com/Ekta-9"><img src="https://icons-samuel.netlify.app/github.png" width="40" height="40" alt="GitHub" title="GitHub"></a>
 &nbsp;
-<a href="https://leetcode.com/u/Ekta_9/"><img src="https://cdn.simpleicons.org/leetcode" width="40" height="40" alt="LeetCode" title="LeetCode"></a>
+<a href="https://leetcode.com/u/Ekta_9/"><img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/main/icons/leetcode.png" width="40" height="40" alt="LeetCode" title="LeetCode"></a>
 &nbsp;
-<a href="https://codeforces.com/profile/ektaharde"><img src="https://cdn.simpleicons.org/codeforces" width="40" height="40" alt="Codeforces" title="Codeforces"></a>
+<a href="https://codeforces.com/profile/ektaharde"><img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/main/icons/codeforces.png" width="40" height="40" alt="Codeforces" title="Codeforces"></a>
 &nbsp;
-<a href="mailto:ektaharde@gmail.com"><img src="https://cdn.simpleicons.org/gmail" width="40" height="40" alt="Email" title="Email"></a>
+<a href="mailto:ektaharde@gmail.com"><img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/main/icons/gmail.png" width="40" height="40" alt="Email" title="Email"></a>
 
 </div>
 
@@ -33,10 +33,10 @@ I build systems where AI/ML meets backend engineering. Training models, building
 <div align="center">
 
 <img src="https://icons-samuel.netlify.app/python.png" width="48" height="48" alt="Python" title="Python">
-<img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" title="PyTorch">
-<img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow" title="TensorFlow">
-<img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="scikit-learn" title="scikit-learn">
-<img src="https://skillicons.dev/icons?i=opencv" width="48" height="48" alt="OpenCV" title="OpenCV">
+<img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/main/icons/pytorch.png" width="48" height="48" alt="PyTorch" title="PyTorch">
+<img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/main/icons/tensorflow.png" width="48" height="48" alt="TensorFlow" title="TensorFlow">
+<img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/main/icons/scikitlearn.png" width="48" height="48" alt="scikit-learn" title="scikit-learn">
+<img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/main/icons/opencv.png" width="48" height="48" alt="OpenCV" title="OpenCV">
 <img src="https://icons-samuel.netlify.app/fastapi.png" width="48" height="48" alt="FastAPI" title="FastAPI">
 <img src="https://icons-samuel.netlify.app/postgresql.png" width="48" height="48" alt="PostgreSQL" title="PostgreSQL">
 <img src="https://icons-samuel.netlify.app/redis.png" width="48" height="48" alt="Redis" title="Redis">

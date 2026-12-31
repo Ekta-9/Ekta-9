@@ -57,7 +57,7 @@ built with production-grade security since it handles patient data.
 An async pipeline that turns dense legal contracts into plain-language summaries, tuned to minimize LLM cost and re-processing.
 
 - Async FastAPI pipeline parsing PDF/DOCX/text contracts into clauses via a job-based background workflow with a polling frontend
-- Cut LLM calls per document **6×** by batching Groq requests with concurrency control and rate-limit backoff
+- Cut LLM calls per document **5×** by batching Groq requests with concurrency control and rate-limit backoff
 - SQLite clause cache eliminating repeat calls entirely on identical re-uploads
 - Self-check-and-retry verification, glossary retrieval via sentence-transformers, readability scoring, and an 85-test mocked suite
 

@@ -15,11 +15,11 @@ Turning real-world problems into working code.
 <a href="mailto:ektaharde@gmail.com"><img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/main/icons/gmail.png" width="40" height="40" alt="Email" title="Email"></a>
 
 </div>
-
+ 
 <div align="center">
-
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW1wNnc5M3VyMmc1bXZuYjAxZmlpYXExcGFjdWFkdjJpeXIxeHczcyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cC4jUAUPDQ91K/giphy.gif" width="400">
-
+ 
+<img src="https://github.com/user-attachments/assets/021eb644-df00-4f32-af39-53187c953d71" width="400" alt="Animated banner">
+ 
 </div>
 
 ---

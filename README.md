@@ -4,11 +4,15 @@
 
 Turning real-world problems into working code.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ektah/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ekta-9)
-[![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Ekta_9/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-%231F8ACB.svg?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/ektaharde)
-[![Gmail](https://img.shields.io/badge/Email-ektaharde%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ektaharde@gmail.com)
+<a href="https://www.linkedin.com/in/ektah/"><img src="https://icons-samuel.netlify.app/linkedin.png" width="40" height="40" alt="LinkedIn" title="LinkedIn"></a>
+&nbsp;
+<a href="https://github.com/Ekta-9"><img src="https://icons-samuel.netlify.app/github.png" width="40" height="40" alt="GitHub" title="GitHub"></a>
+&nbsp;
+<a href="https://leetcode.com/u/Ekta_9/"><img src="https://cdn.simpleicons.org/leetcode" width="40" height="40" alt="LeetCode" title="LeetCode"></a>
+&nbsp;
+<a href="https://codeforces.com/profile/ektaharde"><img src="https://cdn.simpleicons.org/codeforces" width="40" height="40" alt="Codeforces" title="Codeforces"></a>
+&nbsp;
+<a href="mailto:ektaharde@gmail.com"><img src="https://cdn.simpleicons.org/gmail" width="40" height="40" alt="Email" title="Email"></a>
 
 </div>
 
@@ -28,7 +32,18 @@ I build systems where AI/ML meets backend engineering. Training models, building
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,fastapi,postgres,redis,docker,git,aws,postman)](https://skillicons.dev)
+<img src="https://icons-samuel.netlify.app/python.png" width="48" height="48" alt="Python" title="Python">
+<img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="PyTorch" title="PyTorch">
+<img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="TensorFlow" title="TensorFlow">
+<img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="scikit-learn" title="scikit-learn">
+<img src="https://skillicons.dev/icons?i=opencv" width="48" height="48" alt="OpenCV" title="OpenCV">
+<img src="https://icons-samuel.netlify.app/fastapi.png" width="48" height="48" alt="FastAPI" title="FastAPI">
+<img src="https://icons-samuel.netlify.app/postgresql.png" width="48" height="48" alt="PostgreSQL" title="PostgreSQL">
+<img src="https://icons-samuel.netlify.app/redis.png" width="48" height="48" alt="Redis" title="Redis">
+<img src="https://icons-samuel.netlify.app/docker.png" width="48" height="48" alt="Docker" title="Docker">
+<img src="https://icons-samuel.netlify.app/git.png" width="48" height="48" alt="Git" title="Git">
+<img src="https://icons-samuel.netlify.app/aws.png" width="48" height="48" alt="AWS" title="AWS">
+<img src="https://icons-samuel.netlify.app/postman.png" width="48" height="48" alt="Postman" title="Postman">
 
 </div>
 
@@ -57,7 +72,7 @@ built with production-grade security since it handles patient data.
 An async pipeline that turns dense legal contracts into plain-language summaries, tuned to minimize LLM cost and re-processing.
 
 - Async FastAPI pipeline parsing PDF/DOCX/text contracts into clauses via a job-based background workflow with a polling frontend
-- Cut LLM calls per document **6×** by batching Groq requests with concurrency control and rate-limit backoff
+- Cut LLM calls per document **5×** by batching Groq requests with concurrency control and rate-limit backoff
 - SQLite clause cache eliminating repeat calls entirely on identical re-uploads
 - Self-check-and-retry verification, glossary retrieval via sentence-transformers, readability scoring, and an 85-test mocked suite
 

@@ -39,6 +39,7 @@ I build systems where AI/ML meets backend engineering. Training models, building
 <img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/main/icons/opencv.png" width="48" height="48" alt="OpenCV" title="OpenCV">
 <img src="https://icons-samuel.netlify.app/fastapi.png" width="48" height="48" alt="FastAPI" title="FastAPI">
 <img src="https://icons-samuel.netlify.app/postgresql.png" width="48" height="48" alt="PostgreSQL" title="PostgreSQL">
+<img src="https://icons-samuel.netlify.app/supabase.webp" width="48" height="48" alt="Supabase" title="Supabase">
 <img src="https://icons-samuel.netlify.app/redis.png" width="48" height="48" alt="Redis" title="Redis">
 <img src="https://icons-samuel.netlify.app/docker.png" width="48" height="48" alt="Docker" title="Docker">
 <img src="https://icons-samuel.netlify.app/git.png" width="48" height="48" alt="Git" title="Git">

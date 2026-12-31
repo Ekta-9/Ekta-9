@@ -85,12 +85,6 @@ An async pipeline that turns dense legal contracts into plain-language summaries
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/scoreboard.svg" width="500" alt="Pixel scoreboard with my GitHub stats">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/pacman-contribution-graph.svg">
-</picture>
+<img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/scoreboard.svg" width="100%" alt="Pixel scoreboard with my GitHub stats">
 
 </div>

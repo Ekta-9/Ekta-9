@@ -15,11 +15,11 @@ Turning real-world problems into working code.
 <a href="mailto:ektaharde@gmail.com"><img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/main/icons/gmail.png" width="40" height="40" alt="Email" title="Email"></a>
 
 </div>
- 
+
 <div align="center">
- 
+
 <img src="https://github.com/user-attachments/assets/021eb644-df00-4f32-af39-53187c953d71" width="500" alt="Animated banner">
- 
+
 </div>
 
 ---
@@ -85,7 +85,7 @@ An async pipeline that turns dense legal contracts into plain-language summaries
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Ekta-9&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+<img src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/scoreboard.svg" width="100%" alt="Pixel scoreboard with my GitHub stats">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/pacman-contribution-graph-dark.svg">

@@ -72,9 +72,9 @@ An async pipeline that turns dense legal contracts into plain-language summaries
 [![GitHub Streak](https://streak-stats.demolab.com?user=Ekta-9&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/bomberman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/bomberman-contribution-graph.svg">
-  <img alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/bomberman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Ekta-9/Ekta-9/output/pacman-contribution-graph.svg">
 </picture>
 
 </div>
